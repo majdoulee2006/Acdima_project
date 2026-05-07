@@ -183,10 +183,10 @@ export default function InventoryPage() {
           <h1 className="text-3xl font-bold text-gray-900">المخزون</h1>
           <p className="text-gray-500 mt-1">إدارة المخزون ومتابعة الصلاحيات</p>
         </div>
-        <Button className="gap-2">
+        {/* <Button className="gap-2">
           <Package className="h-4 w-4" />
           جرد جديد
-        </Button>
+        </Button> */}
       </div>
 
       {/* بطاقات إحصائية */}
@@ -260,7 +260,7 @@ export default function InventoryPage() {
         <div className="relative flex-1">
           <Search className="absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 text-gray-400" />
           <Input
-            placeholder="بحث بالاسم أو الاسم العلمي أو الباركود..."
+            placeholder="بحث بالاسم او بالاسم العلمي . . ."
             className="pr-10"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
